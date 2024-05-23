@@ -1,2 +1,1 @@
-
-![BancodeDados drawio (1)](https://github.com/igorvicente0712/CollegeDB/assets/81196129/857bb868-0ef4-4247-8bba-c289589539c5)
+![diagrama](https://github.com/igorvicente0712/CollegeDB/assets/79584321/a9805d3a-1fbe-4ea2-9a97-c2fa5a4b367e)
